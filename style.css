@@ -24,7 +24,7 @@
 }
 
 body {
-	background-color: #8c00ff !important;
+	background-color: #5c0e9d !important;
 }
 
 .c-text {
@@ -32,6 +32,11 @@ body {
 	animation-duration: 1s;
 	animation-timing-function: ease-in-out;
 	color: white !important;
+}
+
+hr {
+	border: 1px solid white !important;
+	opacity: 1 !important;
 }
 
 @keyframes text {
