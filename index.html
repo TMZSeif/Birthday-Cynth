@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Happy Birthday Kor!!!</title>
+	<link rel="stylesheet" href="style.css" />
+	<meta name="description" content="Happy Birthday Kor!! From everyone, we all love you so much. You're amazing!" />
+	<meta name="author" content="TMZSeif" />
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+	<div class="card image">
+		<img class="card-img moon" src="Balloon.jpg" alt="picture of moon and stars and clouds" />
+		<div class="card-img-overlay overlay">
+			<h1 class="card-title image-text text-nowrap">HAPPY BIRTHDAY CYNTHYYY!!</h1>
+		</div>
+	</div>
+	<div class="container">
+		<p class="fs-3 c-text">Happy Birthday Cynth!! It's been a very lovely time knowing you and I'm glad to have met you.
+			Here's to many more years together and a lovelier time!! <i>Mwah</i>. Enjoy your week! You're a very kind and creative individual and you should be very happy!
+		</p>
+		<figcaption class="blockquote-footer fs-6 text-center c-text">
+			With all the love in the world <cite title="name">TMZSeif</cite>
+		</figcaption>
+		<p class="fs-3 c-text">Congratulations! You are now older! By a year and one day if it’s the third for you now…
+
+Er- I don’t know what to put in Birthday Messages other than that I’m happy to be here and that you’re awesome and er- um… Keep… up the good work?
+
+I’m failing at this.
+
+Welp! I tried my hardest! Hope you had an amazing birthday and er- I can’t really give you gifts since, y’know, I’m a lazy bastard and all that and I can’t draw or whatever. But I hope my presence means however much!
+
+We appreciate you very much and you're a doll to be around and have in our daily lives and I hope that you stick around forevermore! And... I'm not sure what else to say.</p>
+		<figcaption class="blockquote-footer fs-6 text-center c-text">
+			With all the love in the world <cite title="name">Effervescent Veil</cite>
+		</figcaption>
+		<div class="d-flex justify-content-center">
+			<button type="button" onclick="play()" class="btn btn-danger">
+				<i id="icon" class="bi bi-play-fill"></i>Music
+			</button>
+		</div>
+		<audio id="music" preload="auto" autoplay loop>
+			<source src="Music.mp4" type="audio/mpeg">
+			Your browser does not support audio element unfortunately
+		</audio>
+	</div>
+</body>
+<script>
+	function play() {
+		var audio = document.getElementById("music");
+		var icon = document.getElementById("icon")
+		if (audio.paused) {
+			icon.classList.remove("bi-play-fill")
+			icon.classList.add("bi-pause")
+			audio.play();
+		}
+		else {
+			icon.classList.remove("bi-pause")
+			icon.classList.add("bi-play-fill")
+			audio.pause();
+		}
+	}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+	integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+	crossorigin="anonymous"></script>
+
+</html>

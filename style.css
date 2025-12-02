@@ -1,0 +1,58 @@
+.image {
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+.moon {
+	width: 100%;
+	max-height: 25rem;
+}
+
+.overlay {
+	top: 60% !important;
+}
+
+.image-text {
+	text-align: center;
+	font-family: "Annie Use Your Telescope", cursive;
+  	font-weight: 400;
+	color: #5900ff !important;
+	animation-name: imgtext;
+	animation-duration: 1s;
+	animation-timing-function: ease-in-out;
+	font-size: 4rem;
+}
+
+body {
+	background-color: #8c00ff !important;
+}
+
+.c-text {
+	animation-name: text;
+	animation-duration: 1s;
+	animation-timing-function: ease-in-out;
+	color: white !important;
+}
+
+@keyframes text {
+	0% {
+		opacity: 0;
+		transform: translate(0, 10px);
+	}
+	100% {
+		opacity: 1;
+		transform: translate(0, 0);
+	}
+}
+
+@keyframes imgtext {
+	0% {
+		font-size: 2rem;
+	}
+	70% {
+		font-size: 5rem;
+	}
+	100% {
+		font-size: 4rem;
+	}
+}
